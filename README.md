@@ -73,4 +73,4 @@ Code: [AGPL-3.0](LICENSE).
 
 ---
 
-[RE\*maker](https://remaker.ch) // SEU // Emekulas // [SmartKraft](https://github.com/smrtkrft)
+[RE\*maker](https://remaker.ch) // SEU-Emekulas
