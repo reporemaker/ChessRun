@@ -1,4 +1,5 @@
 name = "chessrun-stats"
+account_id = "5d63035f1fd323c4700aa493c33698c9"
 main = "src/index.ts"
 compatibility_date = "2026-08-01"
 
