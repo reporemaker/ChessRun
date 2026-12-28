@@ -112,7 +112,7 @@ export default function App() {
       </main>
 
       <footer className="foot-bar muted">
-        Günler UTC · ham veri 35 gün, günlük toplamlar kalıcı · IP ve cihaz jetonu hiç saklanmaz · bir SmartKraft projesi
+        Günler UTC · ham veri 35 gün, günlük toplamlar kalıcı · IP ve cihaz jetonu hiç saklanmaz · bir RE*maker projesi
       </footer>
     </div>
   )

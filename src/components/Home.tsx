@@ -315,12 +315,9 @@ export function Home({ onStart, onStartMaharajah, onOpenSettings, onOpenBadges, 
         </div>
 
         <footer className="bi-ft">
-          {/* İmzanın hemen üstünde, ortada: iki yapışık kare - SmartKraft (siyah) ve
-              RE*maker (beyaz). Kendi sitelerine yeni sekmede açılır. */}
-          <nav className="bi-brands" aria-label="SmartKraft · RE*maker">
-            <a className="bi-brand sk" href="https://smartkraft.ch" target="_blank" rel="noopener" title="SmartKraft">
-              <img src="/brand/smartkraft.png" alt="SmartKraft" width="72" height="72" />
-            </a>
+          {/* İmzanın hemen üstünde, ortada: RE*maker karesi (beyaz).
+              Kendi sitesine yeni sekmede açılır. */}
+          <nav className="bi-brands" aria-label="RE*maker">
             <a className="bi-brand rm" href="https://remaker.ch" target="_blank" rel="noopener" title="RE*maker">
               <img src="/brand/remaker.svg" alt="RE*maker" width="72" height="72" />
             </a>
@@ -339,7 +336,6 @@ export function Home({ onStart, onStartMaharajah, onOpenSettings, onOpenBadges, 
           )}
           <span className="bi-ver">
             CHESSRUN v{APP_VERSION} ·{' '}
-            <a href="https://smartkraft.ch" target="_blank" rel="noopener">SmartKraft</a> ·{' '}
             <a href="https://remaker.ch" target="_blank" rel="noopener">RE*maker</a>
           </span>
         </footer>
