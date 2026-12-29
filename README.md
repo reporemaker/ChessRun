@@ -34,7 +34,7 @@ An endless runner on an endlessly scrolling chessboard. You move with chess move
 | **Hunt** ♞ | You become the piece you capture | Hunt the enemy king |
 | **Escape** ♚ | You are the king | Survive without being mated |
 | **Trio** ♛♜♝ | A squad of three, one move per turn | Keep the squad alive |
-| **Maharajah** 🦅 | Falcon: the Maharajah (queen + knight) against a whole army. Hunter: the army against the Maharajah | Falcon: mate the king. Hunter: take the Maharajah |
+| **Maharajah** 🦅 | Falcon: the Maharajah (queen + knight) against a whole army. Hunter: the army against the Maharajah | Falcon: mate the king. Hunter: take the Maharajah. |
 
 ## In short
 
