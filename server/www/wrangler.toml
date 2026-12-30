@@ -1,0 +1,15 @@
+# www.chessrun.app → chessrun.app (301). Panelin Worker'ından (../wrangler.toml)
+# bilerek ayrı: o Worker panel dosyalarını da sunuyor, www oraya bağlansaydı
+# panel arayüzü Access'in önünde olmadığı bir adresten açılırdı.
+# Yayın: cd server && npm run deploy:www
+name = "chessrun-www"
+account_id = "5d63035f1fd323c4700aa493c33698c9"
+main = "../src/www.ts"
+compatibility_date = "2026-08-01"
+workers_dev = false
+preview_urls = false
+
+# Custom Domain: DNS kaydını ve sertifikayı Cloudflare açıyor
+[[routes]]
+pattern = "www.chessrun.app"
+custom_domain = true

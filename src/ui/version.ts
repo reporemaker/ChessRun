@@ -11,7 +11,7 @@ export const APP_VERSION: string = version
 
 /**
  * İletişim adresi - tek kaynak. Hakkında sayfasında ve ileride hata
- * bildirimi gibi yerlerde bu kullanılıyor. Oyunun kendi alan adında değil,
- * smartkraft.ch'de: posta altyapısı orada.
+ * bildirimi gibi yerlerde bu kullanılıyor. Bütün RE*maker işlerinin ortak
+ * adresi; chessrun.app bilerek posta almıyor ve göndermiyor.
  */
-export const CONTACT_MAIL = 'chessrun@smartkraft.ch'
+export const CONTACT_MAIL = 'hallo@remaker.ch'

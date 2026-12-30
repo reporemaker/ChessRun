@@ -101,6 +101,6 @@ it again if the repository moves.
 
 ## Out of scope (on purpose)
 
-Mail — never in the panel; contact and Access sign-in go through `chessrun@smartkraft.ch`.
+Mail: never in the panel; contact goes through `hallo@remaker.ch`.
 Real-time views, data export, multiple admins, moving old `localStorage` data
 (it is kept per device, so it cannot be moved to the server).

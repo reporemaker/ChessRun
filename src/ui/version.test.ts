@@ -4,7 +4,7 @@ import serverPkg from '../../server/package.json'
 import subPkg from '../../sub/package.json'
 import about from '../../public/about.html?raw'
 import readme from '../../README.md?raw'
-import { APP_VERSION } from './version'
+import { APP_VERSION, CONTACT_MAIL } from './version'
 
 /*
  * Sürüm her yerde aynı olmalı (kullanıcı kararı, 23 Ekim 2026): package.json tek
@@ -25,6 +25,16 @@ describe('sürüm', () => {
     const found = [...about.matchAll(/(?:VERSION|VERSIÓN|SÜRÜM) <b>([^<]+)<\/b>/g)].map((m) => m[1])
     expect(found).toHaveLength(5)
     for (const v of found) expect(v).toBe(pkg.version)
+  })
+
+  it('Hakkında sayfası beş dilde aynı iletişim adresini yazıyor', () => {
+    expect(CONTACT_MAIL).toBe('hallo@remaker.ch')
+    const links = [...about.matchAll(/<a href="mailto:([^"?]+)[^"]*">([^<]+)<\/a>/g)]
+    expect(links).toHaveLength(5)
+    for (const [, href, text] of links) {
+      expect(href).toBe(CONTACT_MAIL)
+      expect(text.toLowerCase()).toBe(CONTACT_MAIL)
+    }
   })
 
   it('README güncel sürümü gösteriyor', () => {
