@@ -315,13 +315,6 @@ export function Home({ onStart, onStartMaharajah, onOpenSettings, onOpenBadges, 
         </div>
 
         <footer className="bi-ft">
-          {/* İmzanın hemen üstünde, ortada: RE*maker karesi (beyaz).
-              Kendi sitesine yeni sekmede açılır. */}
-          <nav className="bi-brands" aria-label="RE*maker">
-            <a className="bi-brand rm" href="https://remaker.ch" target="_blank" rel="noopener" title="RE*maker">
-              <img src="/brand/remaker.svg" alt="RE*maker" width="72" height="72" />
-            </a>
-          </nav>
           {remind && !focus ? (
             <span className="bi-hint bi-remind">
               <button type="button" className="bi-remind-go" onClick={() => dismissRemind(true)}>

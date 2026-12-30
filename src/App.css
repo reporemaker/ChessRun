@@ -1219,43 +1219,6 @@
   white-space: nowrap;
 }
 
-/* İmzanın üstündeki marka karesi: yatayda ortalı, tam satır.
-   Boy arkadaki kayan tahtanın karesiyle aynı (.bi-bg: 144px desen = 72px kare). */
-.bi-brands {
-  flex: 0 0 100%;
-  display: flex;
-  justify-content: center;
-  margin-bottom: 4px;
-}
-
-.bi-brand {
-  display: grid;
-  place-items: center;
-  width: 72px;
-  height: 72px;
-  overflow: hidden;
-  transition: opacity 0.15s ease;
-}
-
-.bi-brand.rm {
-  background: #fff;
-}
-
-.bi-brand img {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-
-.bi-brand:hover {
-  opacity: 0.85;
-}
-
-.bi-brand:focus-visible {
-  outline: 2px solid var(--arc-gold);
-  outline-offset: 2px;
-}
-
 /* Kurtarma kodu hatırlatması: ipucu satırında altın, tıklanır; × bir daha göstermez */
 .bi-remind {
   display: flex;
@@ -1347,6 +1310,9 @@
     height: 100%;
     max-height: none;
     border: 0;
+    box-sizing: border-box;
+    /* Ana ekrana eklenince çentik ve alt çizgi içeriği örtmesin */
+    padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
   }
 }
 
@@ -2288,6 +2254,22 @@ button.pop-chip {
   scrollbar-width: thin;
 }
 
+/* Pencere tam ekranken liste de alta kadar uzar (bkz. .pop) */
+@media (max-width: 400px), (max-height: 620px) {
+  .pop.badges {
+    max-width: none;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .bdg-bd {
+    flex: 1;
+    min-height: 0;
+    max-height: none;
+  }
+}
+
 .bdg-sec {
   display: grid;
   gap: 4px;
@@ -2594,6 +2576,8 @@ button.pop-chip {
   margin: 0 auto;
   padding: 24px 18px calc(60px + env(safe-area-inset-bottom));
   display: grid;
+  /* minmax(0): en uzun puan satırı sütunu ekrandan geniş yapmasın */
+  grid-template-columns: minmax(0, 1fr);
   gap: 28px;
   align-content: start;
 }
@@ -3164,6 +3148,7 @@ button.pop-chip {
 }
 
 .page-pv {
+  display: inline-block;
   margin-left: 10px;
   font-size: 13px;
 }
@@ -3256,8 +3241,8 @@ button.pop-chip {
 
   /* Sekmeler 44px numara kutuları, dersin adı yanlarında */
   .ls-tabs {
-    flex: 0 0 auto;
-    grid-auto-columns: 44px;
+    flex: 0 1 auto;
+    grid-auto-columns: minmax(0, 44px);
   }
 
   .ls-tab {
@@ -3272,10 +3257,11 @@ button.pop-chip {
     display: none;
   }
 
+  /* min-content: en uzun kelime sığmıyorsa ad alt satıra geçer */
   .ls-cur {
     display: block;
     flex: 1;
-    min-width: 0;
+    min-width: min-content;
   }
 
   /* Dar ekranda liste değil metin kutusu: yalnızca o anki adım görünür,
@@ -3291,6 +3277,10 @@ button.pop-chip {
 
   .page-score td + td {
     white-space: normal;
+  }
+
+  .ls-nav {
+    flex-wrap: wrap;
   }
 }
 

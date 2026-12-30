@@ -10,17 +10,11 @@
 <!-- Button and version sit inside the heading, so GitHub's h1 underline falls below the version -->
 <h1>ChessRun<br><br>
 <a href="https://chessrun.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Play%20now-chessrun.app-f5c518?style=for-the-badge&amp;labelColor=0b0e14" alt="▶ Play now: chessrun.app" height="68"></a><br>
-<sub><sub>Version 1.1.6</sub></sub>
+<sub><sub>Version 1.1.7</sub></sub>
 </h1>
 
 <p>
-  <img src="docs/screenshots/menu.png" alt="ChessRun main menu" width="180">
-  &nbsp;&nbsp;
-  <img src="docs/screenshots/hunt.png" alt="Hunt mode" width="180">
-  &nbsp;&nbsp;
-  <img src="docs/screenshots/trio.png" alt="Trio mode" width="180">
-  &nbsp;&nbsp;
-  <img src="docs/screenshots/maharajah.png" alt="Maharajah, Falcon role" width="180">
+  <img src="docs/screenshots/phones.png" alt="Eight ChessRun screens in phone frames: Home, Hunt, Escape, Trio, Maharajah, How to play, Badges and Settings" width="100%">
 </p>
 
 </div>
